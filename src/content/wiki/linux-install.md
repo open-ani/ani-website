@@ -12,9 +12,9 @@ authors:
 
 1. 通过 [AUR](https://aur.archlinux.org/) 安装
 
-```
-yay -S animeko-appimage
-```
+      ```
+      yay -S animeko-appimage
+      ```
 
 ### Ubuntu
 
