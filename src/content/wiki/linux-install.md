@@ -10,15 +10,11 @@ authors:
 
 ### Arch Linux
 
-1. 安装 [VLC](https://www.videolan.org/vlc/#download)
+1. 通过 [AUR](https://aur.archlinux.org/) 安装
 
-     ```bash
-     sudo pacman -S --needed vlc
-     ```
-
-     或者参阅 <https://wiki.archlinux.org/title/VLC_media_player#Installation>
-
-2. [安装 GVFS](https://wiki.archlinux.org/title/Java#Java_applications_cannot_open_external_links)
+```
+yay -S animeko-appimage
+```
 
 ### Ubuntu
 
